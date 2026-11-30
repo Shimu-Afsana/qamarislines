@@ -39,7 +39,7 @@ export function ScheduleService() {
     <section className="bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20" aria-labelledby="schedule-services-title">
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-12">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#EF7120]">Qamaris Lines</p>
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#ff0000]">Qamaris Lines</p>
           <h1 id="schedule-services-title" className="mt-3 text-3xl font-semibold tracking-tight text-[#2B3386] sm:text-4xl">Schedule &amp; service connectivity</h1>
           <p className="mt-4 text-sm leading-7 text-[#596181] sm:text-base">A connected network of liner services across key global maritime routes.</p>
         </div>

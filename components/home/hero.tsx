@@ -18,7 +18,7 @@ const slides = [
   {
     // CHANGE YOUR IMAGE HERE
     image: '/images/QSLU Ship 2.jpg',
-    eyebrow: 'OCEAN FREIGHT • GLOBAL REACH',
+    eyebrow: 'OCEAN CARRIER • GLOBAL REACH',
     title: 'Your Goods in Good Hands — Safe, Reliable Carriage',
     description:
       'ALL-WATER DIRECT CONTAINER LINER SERVICE CONNECTING BAY OF BENGAL • WEST COAST OF INDIA • GULF • RED SEA • EAST AFRICA Direct & Reliable Container Liner Services Connecting Indian Subcontinental Inland Points & ICDs via strategic gateway ports to key destinations across the Gulf, Red Sea and East Africa. Faster Transit • Direct Service • Reliable Schedules • Competitive Freight',
@@ -27,7 +27,7 @@ const slides = [
   {
     // CHANGE YOUR IMAGE HERE
     image: '/images/Qamaris Progress.jpeg',
-    eyebrow: 'QAMARIS LINES • TRUSTED CARRIAGE',
+    eyebrow: 'QAMARIS LINES • TRUSTED CARRIER ',
     title: 'Connecting Markets .. Creating Opportunities',
     description:
       'QAMARIS LINES delivers reliable and efficient container liner and multimodal transport solutions, connecting South Asia, the Gulf, Red Sea, East Africa, and Indian Ocean markets.',
@@ -37,7 +37,7 @@ const slides = [
     // CHANGE YOUR IMAGE HERE
     image: '/images/20 Feet Open top Container.jpeg',
     eyebrow: 'CONTAINER LOGISTICS • BUILT TO SCALE',
-    title: 'Every Shipment.Every Document. One Place.',
+    title: 'One Place For: Every Shipment.Every Document.',
     description:
       'Connecting global markets with trusted shipping solutions.',
   },
@@ -84,7 +84,7 @@ function TextInput({
       value={value}
       onChange={(event) => onChange?.(event.target.value)}
       placeholder={placeholder}
-      className="h-12 w-full border border-slate-200 bg-white px-4 text-[15px] font-normal text-slate-800 outline-none transition placeholder:text-slate-400 focus:border-[#EF7120] focus:ring-2 focus:ring-[#EF7120]/15"
+      className="h-12 w-full border border-slate-200 bg-white px-4 text-[15px] font-normal text-slate-800 outline-none transition placeholder:text-slate-400 focus:border-[#ff0000] focus:ring-2 focus:ring-[#ff0000]/15"
     />
   )
 }
@@ -103,7 +103,7 @@ function SelectField({
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-12 w-full appearance-none border border-slate-200 bg-white px-4 pr-10 text-[15px] font-normal text-slate-800 outline-none focus:border-[#EF7120] focus:ring-2 focus:ring-[#EF7120]/15"
+        className="h-12 w-full appearance-none border border-slate-200 bg-white px-4 pr-10 text-[15px] font-normal text-slate-800 outline-none focus:border-[#ff0000] focus:ring-2 focus:ring-[#ff0000]/15"
       >
         {children}
       </select>
@@ -120,7 +120,7 @@ function SearchButton() {
   return (
     <button
       type="button"
-      className="inline-flex h-12 items-center justify-center gap-2 bg-[#EF7120] px-7 text-sm font-bold uppercase tracking-[0.14em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7120] focus-visible:ring-offset-2"
+      className="inline-flex h-12 items-center justify-center gap-2 bg-[#ff0000] px-7 text-sm font-bold uppercase tracking-[0.14em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff0000] focus-visible:ring-offset-2"
     >
       Search
       <ArrowRight className="size-4" />
@@ -153,7 +153,7 @@ function DateField({
       value={value}
       min={min}
       onChange={(event) => onChange(event.target.value)}
-      className="h-12 w-full min-w-0 border border-slate-200 bg-white px-4 text-[15px] font-normal text-[#2B3386] outline-none transition [color-scheme:light] focus:border-[#EF7120] focus:ring-2 focus:ring-[#EF7120]/15"
+      className="h-12 w-full min-w-0 border border-slate-200 bg-white px-4 text-[15px] font-normal text-[#2B3386] outline-none transition [color-scheme:light] focus:border-[#ff0000] focus:ring-2 focus:ring-[#ff0000]/15"
     />
   )
 }
@@ -187,10 +187,10 @@ function ScheduleContent() {
             role="tab"
             aria-selected={mode === item}
             onClick={() => setMode(item)}
-            className={`min-h-11 border px-2 text-[11px] font-bold uppercase tracking-[0.08em] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7120] ${
+            className={`min-h-11 border px-2 text-[11px] font-bold uppercase tracking-[0.08em] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff0000] ${
               mode === item
-                ? 'border-[#EF7120] bg-[#EF7120]/5 text-[#EF7120]'
-                : 'border-slate-200 text-[#2B3386] hover:border-[#EF7120]'
+                ? 'border-[#ff0000] bg-[#ff0000]/5 text-[#ff0000]'
+                : 'border-slate-200 text-[#2B3386] hover:border-[#ff0000]'
             }`}
           >
             {item}
@@ -293,7 +293,7 @@ function ScheduleContent() {
                     value={item}
                     checked={feeder === item}
                     onChange={(event) => setFeeder(event.target.value)}
-                    className="size-4 accent-[#EF7120]"
+                    className="size-4 accent-[#ff0000]"
                   />
 
                   {item}
@@ -358,10 +358,10 @@ function ShippingTools() {
             role="tab"
             aria-selected={tab === item}
             onClick={() => setTab(item)}
-            className={`relative min-h-12 text-xs font-bold uppercase tracking-[0.12em] transition focus-visible:z-10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7120] ${
+            className={`relative min-h-12 text-xs font-bold uppercase tracking-[0.12em] transition focus-visible:z-10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff0000] ${
               tab === item
-                ? 'text-[#EF7120] after:absolute after:inset-x-0 after:-bottom-px after:h-0.5 after:bg-[#EF7120]'
-                : 'text-[#2B3386] hover:text-[#EF7120]'
+                ? 'text-[#ff0000] after:absolute after:inset-x-0 after:-bottom-px after:h-0.5 after:bg-[#ff0000]'
+                : 'text-[#2B3386] hover:text-[#ff0000]'
             }`}
           >
             {item}
@@ -391,7 +391,7 @@ function ShippingTools() {
 
             <button
               type="button"
-              className="h-12 bg-[#EF7120] text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7120] focus-visible:ring-offset-2"
+              className="h-12 bg-[#ff0000] text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff0000] focus-visible:ring-offset-2"
             >
               Shipment Tracking
             </button>
@@ -416,7 +416,7 @@ function ShippingTools() {
 
             <button
               type="button"
-              className="mx-auto mt-2 h-12 bg-[#EF7120] px-8 text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7120]"
+              className="mx-auto mt-2 h-12 bg-[#ff0000] px-8 text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff0000] focus-visible:ring-offset-2"
             >
               Get a Price
             </button>
@@ -477,8 +477,8 @@ export default function Hero() {
       {/* CONTENT */}
       <div className="relative z-10 mx-auto grid min-h-[780px] max-w-[1536px] items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[minmax(0,1fr)_570px] lg:gap-16 lg:px-14 lg:py-24">
         <div className="max-w-2xl text-white">
-          <div className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-[#EF7120]">
-            <span className="h-px w-10 bg-[#EF7120]" />
+          <div className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-[#ff0000]">
+            <span className="h-px w-10 bg-[#ff0000]" />
             {slide.eyebrow}
           </div>
 
@@ -502,7 +502,7 @@ export default function Hero() {
 
           <button
             type="button"
-            className="mt-9 inline-flex min-h-13 items-center gap-3 bg-[#EF7120] px-7 text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#2B3386]"
+            className="mt-9 inline-flex min-h-13 items-center gap-3 bg-[#ff0000] px-7 text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:bg-[#2B3386] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#2B3386]"
           >
             {CTA_LABEL}
             <ArrowRight className="size-4" />
@@ -532,7 +532,7 @@ export default function Hero() {
               onClick={() => setActive(index)}
               className={`h-2 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
                 active === index
-                  ? 'w-10 bg-[#EF7120]'
+                  ? 'w-10 bg-[#ff0000]'
                   : 'w-2 rounded-full border border-white/70 bg-transparent'
               }`}
             />
@@ -541,7 +541,7 @@ export default function Hero() {
       </div>
 
       <div className="absolute bottom-7 right-5 z-10 hidden items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white/60 lg:flex">
-        <span className="size-2 rounded-full bg-[#EF7120]" />
+        <span className="size-2 rounded-full bg-[#ff0000]" />
         Connecting global markets
       </div>
     </section>

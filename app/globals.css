@@ -260,8 +260,8 @@
     @apply bg-background text-foreground;
 
     font-family: "Biome", sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
+    font-size: 12px;
+    line-height: 1.4;
     letter-spacing: 0.005em;
 
     overflow-x: hidden;
@@ -368,7 +368,7 @@
 
 
   :focus-visible {
-    outline: 3px solid rgba(239, 113, 32, 0.45);
+    outline: 3px solid rgba(255, 0, 0, 0.45);
     outline-offset: 4px;
   }
 }
@@ -438,7 +438,7 @@
 
 .schedule-kicker {
   margin: 0 0 .45rem;
-  color: #EF7120;
+  color: #ff0000;
   font-size: .68rem;
   font-weight: 800;
   letter-spacing: .18em;
@@ -518,7 +518,7 @@
 }
 
 .schedule-table-shell:focus-visible {
-  outline: 3px solid #EF7120;
+  outline: 3px solid #ff0000;
   outline-offset: 3px;
 }
 

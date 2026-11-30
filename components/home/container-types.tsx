@@ -33,7 +33,7 @@ export default function ContainerTypes() {
     <section id="container-types" aria-labelledby="container-types-heading" className="bg-white px-5 py-20 text-[#2B3386] sm:px-8 sm:py-24 lg:px-12 lg:py-32">
       <div className="mx-auto max-w-[1180px]">
         <header className="mx-auto mb-12 max-w-2xl text-center sm:mb-16">
-          <p className="mb-4 text-[0.68rem] font-semibold tracking-[0.28em] text-[#EF7120] sm:text-xs">CONTAINER TYPES &amp; SPECIFICATIONS</p>
+          <p className="mb-4 text-[0.68rem] font-semibold tracking-[0.28em] text-[#ff0000] sm:text-xs">CONTAINER TYPES &amp; SPECIFICATIONS</p>
           <h2 id="container-types-heading" className="font-[Biome,Arial,sans-serif] text-3xl font-semibold tracking-[-0.035em] sm:text-4xl lg:text-5xl">Container Types &amp; Specifications</h2>
           <p className="mt-5 text-sm leading-7 text-[#2B3386]/65 sm:text-base">Explore our comprehensive range of shipping containers designed for various cargo and logistics needs.</p>
         </header>
@@ -51,7 +51,7 @@ export default function ContainerTypes() {
               <div className="mt-5 max-w-[430px]">
                 <h3 className="font-[Biome,Arial,sans-serif] text-sm font-semibold tracking-[0.03em] sm:text-base">{container.title}</h3>
                 <p className="mt-3 min-h-[3.5rem] text-xs leading-5 text-[#2B3386]/65 sm:text-sm sm:leading-6">{container.description}</p>
-                <Link href={container.href} className="mt-5 inline-flex items-center gap-2 text-[0.68rem] font-semibold tracking-[0.03em] text-[#2B3386] transition-colors hover:text-[#EF7120] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EF7120] focus-visible:ring-offset-4 sm:text-xs">
+                <Link href={container.href} className="mt-5 inline-flex items-center gap-2 text-[0.68rem] font-semibold tracking-[0.03em] text-[#2B3386] transition-colors hover:text-[#ff0000] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff0000] focus-visible:ring-offset-4 sm:text-xs">
                   Read Specification <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </Link>
               </div>

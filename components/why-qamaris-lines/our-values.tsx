@@ -53,7 +53,7 @@ export default function OurValues() {
               className={`group flex min-h-[270px] flex-col rounded-xl border border-[#e1e5eb] bg-white p-7 shadow-[0_6px_18px_rgba(15,23,42,0.06)] transition-all duration-300 ease-out hover:scale-[1.02] hover:border-[#2B3386]/40 hover:shadow-[0_16px_30px_rgba(15,23,42,0.11)] motion-reduce:transition-none motion-reduce:hover:scale-100 sm:p-8 lg:col-span-2 ${index === 3 ? 'lg:col-start-2' : ''} ${index === 4 ? 'lg:col-start-4' : ''}`}
               key={title}
             >
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#dfe5ec] bg-[#fbfcfd] text-[#2B3386] transition-colors duration-300 group-hover:border-[#EF7120]/60 group-hover:text-[#EF7120] motion-reduce:transition-none" aria-hidden="true">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#dfe5ec] bg-[#fbfcfd] text-[#2B3386] transition-colors duration-300 group-hover:border-[#ff0000]/60 group-hover:text-[#ff0000] motion-reduce:transition-none" aria-hidden="true">
                 <Icon className="h-6 w-6"  aria-hidden />
               </div>
               <div className="mt-7">
@@ -65,7 +65,7 @@ export default function OurValues() {
         </div>
 
         <p className="mt-14 text-center text-xl font-semibold tracking-[-0.03em] text-[#2B3386] sm:mt-16 sm:text-2xl lg:text-3xl">
-          Generating <span className="text-[#EF7120]">&apos;Hope&apos;</span> <span className="mx-1 inline-block text-[#EF7120]" aria-hidden="true">→</span> Delivering <span className="text-[#EF7120]">&apos;Trust&apos;</span>
+          Generating <span className="text-[#ff0000]">&apos;Hope&apos;</span> <span className="mx-1 inline-block text-[#ff0000]" aria-hidden="true">→</span> Delivering <span className="text-[#ff0000]">&apos;Trust&apos;</span>
         </p>
       </div>
     </section>

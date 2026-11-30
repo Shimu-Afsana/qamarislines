@@ -19,8 +19,8 @@ export function ScheduleServiceCard({
   icon: Icon = Ship,
 }: ScheduleServiceCardProps) {
   return (
-    <article className="schedule-card group flex min-h-[330px] flex-col items-center rounded-2xl border border-[#dce0ea] bg-white p-6 text-center shadow-[0_12px_34px_rgba(43,51,134,0.07)] transition-[transform,box-shadow,border-color] duration-400 ease-out hover:-translate-y-1 hover:border-[#EF7120]/55 hover:shadow-[0_20px_44px_rgba(43,51,134,0.14)] motion-reduce:transition-none sm:p-8">
-      <div className="flex size-14 items-center justify-center rounded-xl border border-[#e5e7ef] bg-[#f8f9fc] text-[#2B3386] transition-transform duration-400 ease-out group-hover:scale-105 group-hover:border-[#EF7120]/40 group-hover:text-[#EF7120] motion-reduce:transition-none">
+    <article className="schedule-card group flex min-h-[330px] flex-col items-center rounded-2xl border border-[#dce0ea] bg-white p-6 text-center shadow-[0_12px_34px_rgba(43,51,134,0.07)] transition-[transform,box-shadow,border-color] duration-400 ease-out hover:-translate-y-1 hover:border-[#ff0000]/55 hover:shadow-[0_20px_44px_rgba(43,51,134,0.14)] motion-reduce:transition-none sm:p-8">
+      <div className="flex size-14 items-center justify-center rounded-xl border border-[#e5e7ef] bg-[#f8f9fc] text-[#2B3386] transition-transform duration-400 ease-out group-hover:scale-105 group-hover:border-[#ff0000]/40 group-hover:text-[#ff0000] motion-reduce:transition-none">
         <Icon aria-hidden="true" size={27} strokeWidth={1.8} />
       </div>
 
@@ -38,7 +38,7 @@ export function ScheduleServiceCard({
             {portIndex < route.length - 1 && (
               <ArrowRight
                 aria-hidden="true"
-                className="route-arrow shrink-0 text-[#EF7120]"
+                className="route-arrow shrink-0 text-[#ff0000]"
                 size={15}
                 strokeWidth={2.5}
               />

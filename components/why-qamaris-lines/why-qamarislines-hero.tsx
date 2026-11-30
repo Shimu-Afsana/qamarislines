@@ -77,7 +77,7 @@ export default function WhyQamarisLinesHero() {
             onClick={toggleSound}
             aria-label={isMuted ? 'Turn on background video sound' : 'Mute background video'}
             aria-pressed={!isMuted}
-            className="inline-flex size-12 items-center justify-center rounded-full border border-white/35 bg-[#10174d]/50 text-white backdrop-blur-md transition hover:border-[#EF7120] hover:text-[#EF7120] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EF7120] sm:size-14"
+            className="inline-flex size-12 items-center justify-center rounded-full border border-white/35 bg-[#10174d]/50 text-white backdrop-blur-md transition hover:border-[#ff0000] hover:text-[#ff0000] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff0000] sm:size-14"
           >
             {isMuted ? <VolumeX className="size-5 sm:size-6" /> : <Volume2 className="size-5 sm:size-6" />}
             <span className="sr-only">{isMuted ? 'Sound off' : 'Sound on'}</span>
@@ -85,7 +85,7 @@ export default function WhyQamarisLinesHero() {
         </div>
 
         <section className="mx-auto flex w-full max-w-4xl flex-1 flex-col items-center justify-center py-16 text-center sm:py-20 lg:py-24">
-          <p className="mb-6 text-xs font-bold uppercase tracking-[0.38em] text-[#EF7120] sm:mb-8 sm:text-sm sm:tracking-[0.48em]">
+          <p className="mb-6 text-xs font-bold uppercase tracking-[0.38em] text-[#ff0000] sm:mb-8 sm:text-sm sm:tracking-[0.48em]">
             Why Qamaris Lines
           </p>
           <h1 className="max-w-4xl text-[clamp(3rem,8vw,7.5rem)] font-semibold leading-[0.88] tracking-[-0.065em] text-white">
@@ -102,7 +102,7 @@ export default function WhyQamarisLinesHero() {
         <div className="grid w-full grid-cols-1 gap-7 border-t border-white/20 pt-7 sm:grid-cols-3 sm:gap-4 sm:pt-8">
           {features.map(({ label, icon: Icon }) => (
             <div key={label} className="flex items-center gap-4 sm:flex-col sm:gap-3 sm:text-center">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-white/35 bg-white/5 text-white backdrop-blur-sm transition-colors group-hover:border-[#EF7120] sm:size-16">
+              <span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-white/35 bg-white/5 text-white backdrop-blur-sm transition-colors group-hover:border-[#ff0000] sm:size-16">
                 <Icon className="size-5 sm:size-6" strokeWidth={1.5} aria-hidden="true" />
               </span>
               <span className="text-sm font-medium tracking-wide text-white/90 sm:text-base">{label}</span>

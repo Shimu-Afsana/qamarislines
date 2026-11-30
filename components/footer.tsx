@@ -82,7 +82,7 @@ export function Footer() {
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="inline-block text-[16px] text-[#344767] transition-colors duration-300 hover:text-[#EF7120] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EF7120] sm:text-[17px]"
+                      className="inline-block text-[16px] text-[#344767] transition-colors duration-300 hover:text-[#ff0000] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff0000] sm:text-[17px]"
                     >
                       {link.label}
                     </Link>
@@ -102,7 +102,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={label}
-                  className="group flex size-[62px] items-center justify-center rounded-sm border border-[#EF7120]/35 bg-white text-[#EF7120] transition-colors duration-300 hover:bg-[#EF7120] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EF7120] sm:size-[68px]"
+                  className="group flex size-[62px] items-center justify-center rounded-sm border border-[#ff0000]/35 bg-white text-[#ff0000] transition-colors duration-300 hover:bg-[#ff0000] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff0000] sm:size-[68px]"
                 >
                   {icon === 'instagram' ? (
                     <Camera aria-hidden="true" className="size-6 stroke-[2.2] transition-transform duration-300 group-hover:scale-105" />

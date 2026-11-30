@@ -7,24 +7,24 @@ import { Footer } from '@/components/footer'
 
 export const metadata: Metadata = {
   title: 'Qamaris Lines | Global Shipping, Connected',
-  description: 'Reliable ocean freight and logistics solutions connecting your business to the world.',
+  description: 'Reliable ocean Carrier and logistics solutions connecting your business to the world.',
   generator: 'v0.app',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
+        url: '/images/Qamaris line logo.png',
+      
       },
       {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
+        url: '/images/Qamaris line logo.png',
+       
       },
       {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
+        url: '/images/Qamaris line logo.png',
+      
       },
     ],
-    apple: '/apple-icon.png',
+    apple: '/images/Qamaris line logo.png',
   },
 }
 
