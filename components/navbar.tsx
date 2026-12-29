@@ -33,7 +33,6 @@ const navGroups = [
                { label: 'Multimodal Transport Services', href: '/services/multimodal-transport-services' },
                  { label: 'Intermodal Transport Services', href: '/services/intermodal-transport-services' } ] },
   { label: 'E-Services', links: [ { label: 'Tracking', href: '/e-services/tracking' }, 
-    { label: 'Schedule', href: '/e-services/schedule' },
      { label: 'Bill of Lading', href: '/e-services/bill-of-lading' } ] },
   { label: 'Network', links: [ { label: 'Routes', href: '/network/routes' },
      { label: 'CWS', href: '/network/cws' },

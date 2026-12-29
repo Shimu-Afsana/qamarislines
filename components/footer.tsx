@@ -36,17 +36,32 @@ const socialLinks = [
 
 function SeaLloydMark() {
   return (
-    <Link href="/" aria-label="Sea Lloyd home" className="inline-flex items-center gap-2">
-    
-      <span className="leading-none">
-      <img
-        src="/images/QSL.Logo.-landscape-01 (1).png"
-        alt="Sea Lloyd"
-        className="h-14 w-auto"
-      />
-    
-      </span>   
-    </Link>
+    <div className="flex w-full items-center justify-between">
+  {/* Left Side - Qamaris Logo */}
+  <Link href="/" aria-label="Qamaris home" className="flex items-center">
+    <img
+      src="/images/QSL.Logo.-landscape-01 (1).png"
+      alt="Qamaris Shipping Lines"
+      className="h-14 w-auto"
+    />
+  </Link>
+
+  {/* Center - Petro Asia Group Logo */}
+  <Link
+    href="/"
+    aria-label="Petro Asia Group home"
+    className="absolute left-1/2 flex -translate-x-1/2 flex-col items-center"
+  >
+    <img
+      src="/images/Petroasia-logo.png"
+      alt="Petro Asia Group"
+      className="h-14 w-auto"
+    />
+    <span className="text-xs font-medium leading-tight text-[#ff0000] sm:text-sm">
+      A Company of PetroAsia Group
+    </span>
+  </Link>
+</div>
   )
 }
 

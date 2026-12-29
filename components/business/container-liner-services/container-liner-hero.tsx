@@ -51,7 +51,7 @@ export function ContainerLinerHero() {
 
         <div className="mx-auto flex w-full max-w-[1440px] items-start px-6 py-10 sm:px-10 sm:py-12 lg:px-16 lg:py-12">
           <div className="w-full max-w-2xl max-sm:max-w-60">
-            <p className="mb-4 text-[10px] font-semibold tracking-[0.18em] text-[#ff0000] sm:mb-5 sm:text-xs">
+            <p className="mb-4 text-[8px] font-semibold tracking-[0.10em] text-[#ff0000] sm:mb-5 sm:text-xs">
               CONTAINER LINER SERVICES
             </p>
 
