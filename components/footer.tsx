@@ -38,13 +38,17 @@ function SeaLloydMark() {
   return (
     <div className="flex w-full items-center justify-between">
   {/* Left Side - Qamaris Logo */}
-  <Link href="/" aria-label="Qamaris home" className="flex items-center">
-    <img
-      src="/images/QSL.Logo.-landscape-01 (1).png"
-      alt="Qamaris Shipping Lines"
-      className="h-14 w-auto"
-    />
-  </Link>
+<Link href="/" aria-label="Qamaris home" className="flex flex-col items-center">
+  <img
+    src="/images/QSL.Logo.-landscape-01 (1).png"
+    alt="Qamaris Shipping Lines"
+    className="h-14 w-auto"
+  />
+  <span className="text-xs font-medium leading-tight text-[#ff0000] sm:text-sm">
+    A Company of PetroAsia Group
+  </span>
+</Link>
+  
 
   {/* Center - Petro Asia Group Logo */}
   <Link
@@ -57,9 +61,7 @@ function SeaLloydMark() {
       alt="Petro Asia Group"
       className="h-14 w-auto"
     />
-    <span className="text-xs font-medium leading-tight text-[#ff0000] sm:text-sm">
-      A Company of PetroAsia Group
-    </span>
+    
   </Link>
 </div>
   )
