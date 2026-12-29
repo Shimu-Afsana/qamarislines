@@ -16,7 +16,11 @@ const navigation = [
       { label: 'Home', href: '/' },
       { label: 'About', href: '/about' },
       { label: 'Contact Us', href: '/contact' },
-      { label: 'Company Profile', href: '/company-profile' },
+       {
+      label: 'Company Profile',
+      href: '/documents/qamaris-corporate-profile.pdf',
+      download: true,
+    },
     ],
   },
   {
@@ -103,12 +107,14 @@ export function Footer() {
               <ul className="mt-5 space-y-3.5">
                 {section.links.map((link) => (
                   <li key={link.label}>
-                    <Link
-                      href={link.href}
-                      className="inline-block text-[16px] text-[#344767] transition-colors duration-300 hover:text-[#ff0000] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff0000] sm:text-[17px]"
-                    >
-                      {link.label}
-                    </Link>
+                   <Link
+  href={link.href}
+  download={'download' in link && link.download ? true : undefined}
+  target={'download' in link && link.download ? '_blank' : undefined}
+  className="inline-block text-[16px] text-[#344767] transition-colors duration-300 hover:text-[#ff0000] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff0000] sm:text-[17px]"
+>
+  {link.label}
+</Link>
                   </li>
                 ))}
               </ul>
