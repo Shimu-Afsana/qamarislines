@@ -34,36 +34,42 @@ const socialLinks = [
   { label: 'Instagram', href: 'https://www.instagram.com', icon: 'instagram' },
 ]
 
+
 function SeaLloydMark() {
   return (
-    <div className="flex w-full items-center justify-between">
-  {/* Left Side - Qamaris Logo */}
-<Link href="/" aria-label="Qamaris home" className="flex flex-col items-center">
-  <img
-    src="/images/QSL.Logo.-landscape-01 (1).png"
-    alt="Qamaris Shipping Lines"
-    className="h-14 w-auto"
-  />
-  <span className="text-xs font-medium leading-tight text-[#ff0000] sm:text-sm">
-    A Company of PetroAsia Group
-  </span>
-</Link>
-  
+    <div className="grid w-full grid-cols-2 items-center gap-3 sm:gap-8 lg:grid-cols-[1fr_auto_1fr] lg:gap-0">
 
-  {/* Center - Petro Asia Group Logo */}
-  <Link
-    href="/"
-    aria-label="Petro Asia Group home"
-    className="absolute left-1/2 flex -translate-x-1/2 flex-col items-center"
-  >
-    <img
-      src="/images/Petroasia-logo.png"
-      alt="Petro Asia Group"
-      className="h-14 w-auto"
-    />
-    
-  </Link>
-</div>
+      {/* Qamaris Logo - Left */}
+      <Link
+        href="/"
+        aria-label="Qamaris home"
+        className="flex min-w-0 flex-col items-center justify-center lg:items-start"
+      >
+        <img
+          src="/images/QSL.Logo.-landscape-01 (1).png"
+          alt="Qamaris Shipping Lines"
+          className="h-auto w-full max-w-[150px] object-contain sm:max-w-[210px] md:max-w-[230px] lg:max-w-[250px]"
+        />
+
+        <span className="mt-1 text-center text-[9px] font-medium leading-tight text-[#ff0000] sm:text-xs md:text-sm">
+          A Company of PetroAsia Group
+        </span>
+      </Link>
+
+      {/* PetroAsia Group Logo - Center */}
+      <Link
+        href="/"
+        aria-label="Petro Asia Group home"
+        className="flex min-w-0 items-center justify-center lg:col-start-2 lg:col-end-3"
+      >
+        <img
+          src="/images/Petroasia-logo.png"
+          alt="Petro Asia Group"
+          className="h-auto w-full max-w-[130px] object-contain sm:max-w-[180px] md:max-w-[200px] lg:max-w-[220px]"
+        />
+      </Link>
+
+    </div>
   )
 }
 
